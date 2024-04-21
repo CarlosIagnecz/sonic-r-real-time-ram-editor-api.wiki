@@ -31,6 +31,8 @@ Read the equivalents from [Sonic Retro](https://info.sonicretro.org/Sonic_R/Tech
 Format:
 **Sonic Retro** - API String
 
+### Global variables
+
 - **Windowed** - "windowed"
 - **Render Mode** - "renderMode"
 - **X Resolution** - "xResolution"
@@ -60,4 +62,63 @@ Format:
 - **Character lock array** - "charUnlockArray"
 - **Player struct** - (Split into 5) "p1Data","p2Data","p3Data","p4Data","p5Data"
 
-## Variables
+### Player struct
+Use these in the offset in conjuction with "pXData"
+
+- **X Position** - pX
+- **Y Position** - pY
+- **Z Position** - pZ
+- **YZ Rotation** - pYZ
+- **XZ Rotation** - pXZ
+- **XY Rotation** - pXY
+- **Ring Count** - pRingCount
+- **Animation Frame?** - pAnimFrame
+- **X Position Mirror [???]** - pXmirror
+- **Y Position Mirror [???]** - pYmirror
+- **Z Position Mirror [???]** - pZmirror
+- **X Speed** - pXspeed
+- **Y Speed** - pYspeed
+- **Z Speed** - pZspeed
+- **Ground Height** - pGroundHeight
+- **In Water?** - pInWater
+- **Time Until Sink** - pSinkTime
+- **Forwards Speed RO** - pMomentum
+- **Distance on Track [?]** - pTrackDist
+- **Lap 1 Time** - pLapTime1
+- **Lap 2 Time** - pLapTime2
+- **Lap 3 Time** - pLapTime3
+- **Current Place (Center/Player)** - pPlace
+- **Current Lap (Center/Player)** - pLap
+- **Most Recent Item** - pItemIcon
+- **Item Get Cooldown Time** - pItemCooldown
+- **Water splash timer [?]** - pWaterSplashTimer
+- **Depth into water** - pWaterDepth
+- **Pressing Forward** - pPressFoward
+- **Camera XZ Rotation** - pCamXZ
+- **Ground Flag** - pGrndFlag
+- **Tails/Knuckles flight mode** - pFlightMode
+- **Time in air** - pMidAirTime
+- **Current Animation** - pAnim
+- **Animation Frame (??)** - pAniFrame
+- **Loop Mode** - pLoopMode
+- **Current Collision Layer** - pColideLayer
+- **Above Geometry** - pAboveGeometry
+- **Above Geometry Mirror** - pAboveGeometryMirror
+- **Slope RX** - pSlopeRX
+- **Slope Magnitude** - pSlopeMagnitude
+- **Slope RZ** - pSlopeRZ
+- **Loop ?** - pLoop
+- **Loop XZ Pos** - pLoopXZPos
+- **Loop Distance** - pLoopDist
+- **Loop ?** - pLoop2
+- **Loop XZ Momentum** - pLoopXZMom
+- **Loop Momentum** - pLoopMom
+- **Drift Direction?** - pDriftDir
+- **Sound FX** - pSfx
+- **Always 1** - pUnknown
+- **Identity** - pId
+- **AI Area Start** - pAI
+- **Player Model** - pModel
+- **Running Animation** - pRunAnim
+- **Number of Balloons** - pBaloons
+- **Last Balloon Timer?** - pLastBalTim
