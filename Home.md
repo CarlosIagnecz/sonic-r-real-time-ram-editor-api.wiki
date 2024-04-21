@@ -1,6 +1,0 @@
-# Main Page
-
-## Functions
-
-
-## Variables
