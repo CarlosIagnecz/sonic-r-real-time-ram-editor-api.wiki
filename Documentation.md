@@ -25,6 +25,29 @@ Parameters:
 - _off_: Used for player data, offsets the address & changes data type if compatible
 - _pv_: If false returns the ctype, if true returns the python equivalent
 
+
+### bitfield(name:string)
+Function to return a bit string
+
+Parameters:
+- _name_: The address' name
+
+### btst (num:ctype.u_short, bit:int, debug=False)
+Function to test a bit in a short
+
+Parameters:
+- _num_: A ctype short to be checked
+- _bit_: The index to get the value
+- _debug_: When *True*, prints the binary inverted with the 'bit' place highlighted.
+
+### plrInputTest (player:int, move, debug=False)
+Function to test player input easely with the player number and move
+
+Parameters:
+- _player_: The player's number from 1 to 4
+- _move_: A name or index from the Control Bitfield constants to test for
+- _debug_: When *True*, prints the btst debug value.
+
 ## Sonic R RAM Addresses
 Read the equivalents from [Sonic Retro](https://info.sonicretro.org/Sonic_R/Technical_information/Windows_PC)
 
@@ -61,6 +84,20 @@ Format:
 - **Texture Buffer Pointers** - "textureBufferPtrs" (Read/Write to pointer not dest)
 - **Character lock array** - "charUnlockArray"
 - **Player struct** - (Split into 5) "p1Data","p2Data","p3Data","p4Data","p5Data"
+### Controls Bitfield
+Use these in plrInputTest
+
+- **LBrake** - "LBrake"
+- **Camera** - "Camera"
+- **RBrake** - "RBrake"
+- **Spindash/Accelerate** - "Accel"
+- **Jump** - "Jump"
+- **Start** - "Start"
+- **Up** - "Up"
+- **Down** - "Down"
+- **Left** - "Left"
+- **Right** - "Right"
+- **Spindash/Accelerate || Up** - "Foward"
 
 ### Player struct
 Use these in the offset in conjuction with "pXData"
